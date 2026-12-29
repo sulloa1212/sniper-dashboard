@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-29",
+    "file": "archive/2026-12-29.html",
+    "label": "Tue Dec 29"
+  },
+  {
     "date": "2026-12-28",
     "file": "archive/2026-12-28.html",
     "label": "Mon Dec 28"
@@ -18,10 +23,5 @@
     "date": "2026-12-23",
     "file": "archive/2026-12-23.html",
     "label": "Wed Dec 23"
-  },
-  {
-    "date": "2026-12-22",
-    "file": "archive/2026-12-22.html",
-    "label": "Tue Dec 22"
   }
 ]
